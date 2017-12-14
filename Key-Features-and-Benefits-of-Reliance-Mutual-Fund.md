@@ -2,7 +2,7 @@
 
 Incorporated in 1995, Reliance Mutual Fund is one of the fastest growing mutual funds in India. The company works with a customer centric approach and provides profitable returns to the customers. Reliance Mutual Fund provides wide range of fund options to invest.  The funds offered by Reliance Mutual Fund is classified under 5 classes i.e. equity funds, debt funds, gold fund, liquid fund and retirement fund.  Subject to an individual choice of funds and terms and condition, the funds are available in 20 distinctive categories for investment like short term, ultra-short term, Gilt, monthly income plan, ETF, liquid. 
 
-With wide range of fund options, [Relaance mutual fund](https://www.policybazaar.com/mutual-funds/reliance-mutual-fund/) fulfill all the investment needs of the investors and many more benefits.
+With wide range of fund options, [Reliance mutual fund](https://www.policybazaar.com/mutual-funds/reliance-mutual-fund/) fulfill all the investment needs of the investors and many more benefits.
  
 **Types of Funds offered by Reliance Mutual Fund**
 
